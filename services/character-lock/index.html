@@ -544,8 +544,38 @@ body.th-open{overflow:hidden}
 .glist{color:var(--soft);max-width:70ch;margin:0 0 14px;padding-left:22px}
 .glist li{margin-bottom:6px}
 @media (max-width:520px){.cmp{font-size:.85rem}.cmp th,.cmp td{padding:8px}}
+/* P10 design pass */
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--paper);color:var(--stage);padding:12px 18px;font-weight:700;text-decoration:none;border-radius:2px}
+.skip:focus{top:12px}
+.nav ul a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .35s var(--ease),color .2s}
+.nav ul a:hover,.nav ul a:focus-visible{background-size:100% 1px}
+.svc-rel a{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.svc-rel a:hover,.svc-rel a:focus-visible{background-size:100% 2px}
+@media (min-width:901px){
+ .hero{padding-block:clamp(24px,3.4vw,52px) clamp(40px,6vw,80px)}
+ .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ .hero h1{font-size:clamp(2.5rem,4.6vw,4.35rem)}
+ .hero .idc{margin-bottom:18px}
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc strong{font-size:1.15rem}
+ .hero .lede{margin-top:18px}
+ .hero .ctas{margin-top:24px}
+ .reel{height:clamp(420px,40vw,560px)}
+}
+@media (max-width:900px){
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc .slate{letter-spacing:.04em} .hero .reel{order:6;margin-top:28px} .hero{padding-top:18px} .hero .idc{margin-bottom:12px} .hero .lede{margin-top:14px;font-size:1.06rem} .hero .ctas{margin-top:18px}
+}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:.28s var(--ease) both vtOut}
+ ::view-transition-new(root){animation:.42s var(--ease) both vtIn}
+ @keyframes vtOut{to{opacity:0;transform:translateY(-12px)}}
+ @keyframes vtIn{from{opacity:0;transform:translateY(16px)}}
+}
 </style>
 
+<a class="skip" href="#app">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="me" href="#top" data-home><img src="/media/me.jpg" alt="Hafiz Afaq" width="40" height="40"><span class="nm">Hafiz Afaq<span class="tag">AI GUY</span></span></a>
@@ -611,6 +641,16 @@ body.th-open{overflow:hidden}
   <div class="sec-head"><h2>What Character Lock is</h2><p>A working method, not a button in a tool.</p></div>
   <p class="gbody">Character Lock is a working method for keeping one character identical across every shot of an AI ad. It is a system Hafiz Afaq runs by hand on every job, not a button in a tool and not a filter. The character is cast once, locked with a turnaround sheet and identity marks, and then checked frame by frame through the edit.</p>
   <p class="gbody">One honest note first. The name is not unique. Lovart lists a feature called Character Lock (Lovart), and other tools sell consistency features under similar names. This page does not claim the term. What is different here is the system behind the name and the finished proof that the system works. That is what this page shows.</p>
+</div></section>
+<section class="sec clfig" style="background:var(--stage-2);border-block:1px solid var(--line)" aria-labelledby="clfig-h"><div class="wrap">
+  <style>.clfig .flow{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;counter-reset:s}.clfig .flow li{background:var(--stage);padding:16px 18px;border-top:2px solid var(--red);counter-increment:s}.clfig .flow li::before{content:"0" counter(s);display:block;font:700 .78rem/1 var(--f-slate,monospace);letter-spacing:.12em;color:var(--red);margin-bottom:8px}.clfig .flow b{display:block;color:var(--paper);margin-bottom:4px}.clfig .flow span{font-size:.92rem;opacity:.78}.clfig .pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.clfig .pair h3{margin:0 0 10px;font-size:1rem}.clfig .pair .two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.clfig figure{margin:0}.clfig figure img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#111;max-height:520px}.clfig figcaption{font-size:.84rem;opacity:.75;margin-top:6px}@media (max-width:900px){.clfig .flow{grid-template-columns:1fr 1fr}.clfig .pairs{grid-template-columns:1fr}}</style>
+  <div class="sec-head"><h2 id="clfig-h">How the lock works, shown on a real film</h2><p>Four stages, then the proof: the same two characters from ULTRA in different rooms and different light.</p></div>
+  <ol class="flow"><li><b>Brief</b><span>Who the character is, what they wear, what they must never do.</span></li><li><b>Turnaround sheet</b><span>Front, side and back on flat grey, with fixed identity marks.</span></li><li><b>Start frames</b><span>Every shot attaches the same sheets, with lens and light written down.</span></li><li><b>Animate and QC</b><span>Each clip is checked frame by frame against the sheet before it goes in the edit.</span></li></ol>
+  <div class="pairs">
+    <div class="pair"><h3>Dad: kitchen, then garage</h3><div class="two"><figure><img src="/media/ultra-s1.webp" alt="ULTRA: the grizzly dad in a grey tee in the kitchen, holding the old tin" loading="lazy" width="720" height="1280"><figcaption>Kitchen, morning window light</figcaption></figure><figure><img src="/media/ultra-s3.webp" alt="ULTRA: the same grizzly dad in the same grey tee, now in the garage" loading="lazy" width="720" height="1280"><figcaption>Garage, low golden sun</figcaption></figure></div></div>
+    <div class="pair"><h3>Friend: garage, then truck</h3><div class="two"><figure><img src="/media/ultra-s2.webp" alt="ULTRA: the Labrador friend in flannel in the garage" loading="lazy" width="720" height="1280"><figcaption>Garage, sun through the door</figcaption></figure><figure><img src="/media/ultra-s4.webp" alt="ULTRA: the same Labrador friend by the truck, a third location" loading="lazy" width="720" height="1280"><figcaption>Truck, a third location</figcaption></figure></div></div>
+  </div>
+  <p class="gbody" style="margin-top:22px">Same face, same clothes, new light. That holds across more than 25 clips in the 3:13 film. <a href="/work/ultra/">See the full ULTRA case study <span aria-hidden="true">→</span></a></p>
 </div></section>
 <section class="sec" style="border-top:1px solid var(--line)"><div class="wrap">
   <div class="sec-head"><h2>What the method does not promise</h2><p>The system is the promise, not a guarantee.</p></div>
@@ -695,6 +735,6 @@ body.th-open{overflow:hidden}
   <div class="list" id="studioList"></div>
 </aside>
 
-<script src="/app.js?v=d8f3ceef"></script>
+<script src="/app.js?v=8cd1aa82"></script>
 
 </html>

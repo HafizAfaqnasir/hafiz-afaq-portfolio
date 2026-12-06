@@ -26,6 +26,13 @@ Prices in USD. A single AI video ad starts at $1,200. A three-ad testing pack is
 - [How to keep the same character identical in every shot](https://hafiz-afaq-portfolio.vercel.app/guides/keep-same-character-identical-ai-video/): The fix is not a better prompt. It is a system: the same words and the same first frame, on every clip. The method behind ULTRA: one bear dad, 25+ clips.
 - [How long does an AI video ad take?](https://hafiz-afaq-portfolio.vercel.app/guides/how-long-does-an-ai-video-ad-take/): Most standard short ads take 1 to 3 days from an approved brief. The four stages, what you approve at each one, and what to send first.
 
+## Tools, comparisons and industries
+- [AI video ad cost calculator](https://hafiz-afaq-portfolio.vercel.app/tools/ai-video-ad-cost-calculator/): Work out what your AI video ads will cost: single ads from $1,200, a three-ad pack at $2,950 or monthly creative at $4,800 for 8 ads.
+- [AI UGC tools vs a done-for-you AI ad](https://hafiz-afaq-portfolio.vercel.app/compare/ai-ugc-tools-vs-done-for-you/): Arcads, Creatify, Runway or a directed AI ad: published tool prices dated 13 Nov 2026, the retake maths, and when each one is the right buy.
+- [AI video ads for fashion & apparel brands](https://hafiz-afaq-portfolio.vercel.app/industries/fashion-apparel/): A real garment from your store, one model who never changes, and a logo that stays readable in every cut.
+- [AI video ads for home appliance & gadget brands](https://hafiz-afaq-portfolio.vercel.app/industries/home-appliances-gadgets/): Product films and UGC ads built from the real machine, its real buttons and quirks, with proof in the first frame.
+- [AI video ads for law firms, clinics & B2B services](https://hafiz-afaq-portfolio.vercel.app/industries/professional-services/): Honest claims, no faked faces, and one consistent presenter across every clip.
+
 ## Case studies
 - [ULTRA: A bear dad, a dog best friend, and one tin.](https://hafiz-afaq-portfolio.vercel.app/work/ultra/): Character story ad. A three-minute story ad where every lead is an animal, and each one has to be the same animal in every scene.
 - [Optimum Vision: Every other room gets erased.](https://hafiz-afaq-portfolio.vercel.app/work/erased/): B2B brand film. A 56-second film for a Karachi digital-signage company: the places a visitor forgets turn into pencil and rub away. The room with the Optimum wall stays.

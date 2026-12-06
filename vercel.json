@@ -30,6 +30,21 @@
       "source": "/work/index.html",
       "destination": "/work/",
       "statusCode": 301
+    },
+    {
+      "source": "/tools/:slug/index.html",
+      "destination": "/tools/:slug/",
+      "statusCode": 301
+    },
+    {
+      "source": "/compare/:slug/index.html",
+      "destination": "/compare/:slug/",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/:slug/index.html",
+      "destination": "/industries/:slug/",
+      "statusCode": 301
     }
   ],
   "headers": [
