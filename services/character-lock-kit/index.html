@@ -49,6 +49,7 @@ document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e
 if(t.id==='bMail'){ev('generate_lead',{method:'brief_builder'});return;}
 var h=t.getAttribute('href')||'';
 if(h.indexOf('mailto:')===0){ev('email_click');return;}
+if(h.indexOf('wa.me/')!==-1){ev('whatsapp_click',{link_url:h});return;}
 if(h.indexOf('linkedin.com/in/hafizafaqnasir')!==-1){ev('linkedin_click',{link_url:'https://www.linkedin.com/in/hafizafaqnasir/'});}});})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://hafiz-afaq-portfolio.vercel.app/services/character-lock-kit/#page", "url": "https://hafiz-afaq-portfolio.vercel.app/services/character-lock-kit/", "name": "Character Lock Kit — Free PDF Download | Hafiz Afaq", "description": "The free Character Lock Kit: the character sheet template, the prompt-lock checklist and the ULTRA worked example. Download the PDF — no email needed.", "author": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}, "mainEntity": {"@id": "https://hafiz-afaq-portfolio.vercel.app/services/character-lock-kit/#kit"}}, {"@type": "CreativeWork", "@id": "https://hafiz-afaq-portfolio.vercel.app/services/character-lock-kit/#kit", "name": "Character Lock Kit", "description": "The free Character Lock Kit: the character sheet template, the prompt-lock checklist and the ULTRA worked example. Download the PDF — no email needed.", "url": "https://hafiz-afaq-portfolio.vercel.app/media/character-lock-kit.pdf", "encodingFormat": "application/pdf", "author": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hafiz-afaq-portfolio.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://hafiz-afaq-portfolio.vercel.app/services/"}, {"@type": "ListItem", "position": 3, "name": "Character Lock Kit", "item": "https://hafiz-afaq-portfolio.vercel.app/services/character-lock-kit/"}]}, {"@type": "Person", "@id": "https://hafiz-afaq-portfolio.vercel.app/#person", "name": "Hafiz Afaq", "alternateName": ["Hafiz Afaq (AI Guy)"], "url": "https://hafiz-afaq-portfolio.vercel.app/", "email": "afaqn4286@gmail.com", "image": "https://hafiz-afaq-portfolio.vercel.app/media/me.jpg", "jobTitle": "AI Filmmaker & Creative Director", "description": "AI filmmaker and creative director who makes AI video ads, UGC ads, brand films and educational videos for brands.", "sameAs": ["https://www.linkedin.com/in/hafizafaqnasir/", "https://www.upwork.com/freelancers/~01b986b8b995885ee7", "https://www.behance.net/afaqnasir3", "https://vimeo.com/hafizafaq", "https://contra.com/afaq_nasir_1rx4oyk1", "https://www.facebook.com/profile.php?id=61596075887661", "https://www.youtube.com/@hafizafaqai", "https://dev.to/hafizafaqnasir", "https://hafizafaq.hashnode.dev/"], "worksFor": {"@type": "Organization", "name": "TBH Media Studio"}, "address": {"@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Virtual University of Pakistan"}, {"@type": "CollegeOrUniversity", "name": "Institute of Business Administration (IBA) Karachi"}], "knowsAbout": ["AI video production", "AI filmmaking", "AI UGC ads", "Generative AI video", "Character consistency", "Creative direction", "Video editing", "Sound design", "Google Veo", "Kling", "Trademark registration", "DRAP regulatory dossiers"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI video ad production", "serviceType": "AI video ad production", "areaServed": ["US", "GB", "CA", "AU", "AE", "PK"], "provider": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI UGC video ads", "serviceType": "AI UGC video ads", "areaServed": ["US", "GB", "CA", "AU", "AE", "PK"], "provider": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI brand films", "serviceType": "AI brand films", "areaServed": ["US", "GB", "CA", "AU", "AE", "PK"], "provider": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI educational video series", "serviceType": "AI educational video series", "areaServed": ["US", "GB", "CA", "AU", "AE", "PK"], "provider": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI character design and consistency", "serviceType": "AI character design and consistency", "areaServed": ["US", "GB", "CA", "AU", "AE", "PK"], "provider": {"@id": "https://hafiz-afaq-portfolio.vercel.app/#person"}}}]}]}</script>
@@ -547,7 +548,7 @@ body.th-open{overflow:hidden}
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="me" href="#top" data-home><img src="media/me.jpg" alt="Hafiz Afaq" width="40" height="40"><span class="nm">Hafiz Afaq<span class="tag">AI GUY</span></span></a>
+    <a class="me" href="#top" data-home><img src="/media/me.jpg" alt="Hafiz Afaq" width="40" height="40"><span class="nm">Hafiz Afaq<span class="tag">AI GUY</span></span></a>
     <ul>
       <li class="dd"><details id="projMenu"><summary>Projects ▾</summary><div class="dd-menu" id="projList"></div></details></li>
       <li><a href="#services" data-home>Services</a></li>
@@ -590,7 +591,7 @@ body.th-open{overflow:hidden}
     <h1>Character Lock Kit: the <span class="hl">free</span> PDF.</h1>
     <p class="logline">Keep one character identical in every shot of an AI video ad. The same method behind ULTRA, free to download.</p>
     <p class="logline">Free PDF, no email needed. The same worksheet used to lock ULTRA's bear across more than 25 clips in a 3-minute film.</p>
-    <div class="ctas"><a class="btn btn-red" href="media/character-lock-kit.pdf" download>Download the free Character Lock Kit (PDF, 4 pages) <span aria-hidden="true">↓</span></a><a class="btn btn-ghost" href="/services/character-lock/">See the method</a></div>
+    <div class="ctas"><a class="btn btn-red" href="/media/character-lock-kit.pdf" download>Download the free Character Lock Kit (PDF, 4 pages) <span aria-hidden="true">↓</span></a><a class="btn btn-ghost" href="/services/character-lock/">See the method</a></div>
   </div>
   <div class="svc-for reveal" style="animation-delay:.12s"><span class="slate"><b>The kit</b></span><ul><li>PDF, 4 pages — print it, or type straight into the boxes</li><li>10 fillable fields on the character sheet</li><li>No email needed. Free to share.</li></ul></div>
 </header>
@@ -604,8 +605,8 @@ body.th-open{overflow:hidden}
 </div></section>
 <section class="sec"><div class="wrap">
   <div class="sec-head"><h2>Download the kit</h2><p>No email needed. Free to share.</p></div>
-  <div class="ctas"><a class="btn btn-red" href="media/character-lock-kit.pdf" download>Download the free Character Lock Kit (PDF, 4 pages) <span aria-hidden="true">↓</span></a></div>
-  <p style="margin-top:12px">Also free: the <a href="media/ai-video-quote-checklist.pdf" download>AI video quote checklist (PDF)</a>: 5 things your quote must include.</p>
+  <div class="ctas"><a class="btn btn-red" href="/media/character-lock-kit.pdf" download>Download the free Character Lock Kit (PDF, 4 pages) <span aria-hidden="true">↓</span></a></div>
+  <p style="margin-top:12px">Also free: the <a href="/media/ai-video-quote-checklist.pdf" download>AI video quote checklist (PDF)</a>: 5 things your quote must include.</p>
   <p style="color:var(--soft);margin-top:16px">Made by Hafiz Afaq, AI filmmaker &amp; creative director in Karachi, working remotely for brands in the US, UK, Canada, Australia and the UAE. Portfolio: <a href="https://hafiz-afaq-portfolio.vercel.app/">hafiz-afaq-portfolio.vercel.app</a> · Write to me: <a href="mailto:afaqn4286@gmail.com">afaqn4286@gmail.com</a></p>
 </div></section></main>
 
@@ -658,6 +659,6 @@ body.th-open{overflow:hidden}
   <div class="list" id="studioList"></div>
 </aside>
 
-<script src="/app.js?v=fbb701d8"></script>
+<script src="/app.js?v=d8f3ceef"></script>
 
 </html>
