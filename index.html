@@ -544,8 +544,38 @@ body.th-open{overflow:hidden}
 .glist{color:var(--soft);max-width:70ch;margin:0 0 14px;padding-left:22px}
 .glist li{margin-bottom:6px}
 @media (max-width:520px){.cmp{font-size:.85rem}.cmp th,.cmp td{padding:8px}}
+/* P10 design pass */
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--paper);color:var(--stage);padding:12px 18px;font-weight:700;text-decoration:none;border-radius:2px}
+.skip:focus{top:12px}
+.nav ul a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .35s var(--ease),color .2s}
+.nav ul a:hover,.nav ul a:focus-visible{background-size:100% 1px}
+.svc-rel a{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.svc-rel a:hover,.svc-rel a:focus-visible{background-size:100% 2px}
+@media (min-width:901px){
+ .hero{padding-block:clamp(24px,3.4vw,52px) clamp(40px,6vw,80px)}
+ .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ .hero h1{font-size:clamp(2.5rem,4.6vw,4.35rem)}
+ .hero .idc{margin-bottom:18px}
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc strong{font-size:1.15rem}
+ .hero .lede{margin-top:18px}
+ .hero .ctas{margin-top:24px}
+ .reel{height:clamp(420px,40vw,560px)}
+}
+@media (max-width:900px){
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc .slate{letter-spacing:.04em} .hero .reel{order:6;margin-top:28px} .hero{padding-top:18px} .hero .idc{margin-bottom:12px} .hero .lede{margin-top:14px;font-size:1.06rem} .hero .ctas{margin-top:18px}
+}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:.28s var(--ease) both vtOut}
+ ::view-transition-new(root){animation:.42s var(--ease) both vtIn}
+ @keyframes vtOut{to{opacity:0;transform:translateY(-12px)}}
+ @keyframes vtIn{from{opacity:0;transform:translateY(16px)}}
+}
 </style>
 
+<a class="skip" href="#app">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="me" href="#top" data-home><img src="/media/me.jpg" alt="Hafiz Afaq" width="40" height="40"><span class="nm">Hafiz Afaq<span class="tag">AI GUY</span></span></a>
@@ -724,7 +754,7 @@ body.th-open{overflow:hidden}
     <div class="svc-for"><h3>Three-ad testing pack</h3><p><strong>$2,950</strong> for three ads, about $983 per ad</p><ul><li>Three ads on one campaign idea, each with a different hook or angle</li><li>One Character Lock built once and reused across all three</li><li>9:16 masters plus 4:5 and 1:1 cut-downs per ad</li><li>Captions and sound, AI labelling where the platform requires it</li><li>2 revision rounds per ad</li><li>Paid-social usage for 12 months included</li></ul></div>
     <div class="svc-for"><h3>Monthly creative</h3><p><strong>$4,800</strong> a month for 8 ads, about $600 per ad</p><ul><li>8 ads a month, planned monthly</li><li>Shared character library that grows over time</li><li>9:16 masters plus 4:5 and 1:1 cut-downs per ad</li><li>Captions and sound, AI labelling where the platform requires it</li><li>2 revision rounds per ad</li><li>Paid-social usage for 12 months included</li><li>3-month minimum, then month to month</li><li>Limited to two clients at a time</li></ul></div>
   </div>
-  <p class="gbody">Prices in USD. 50% deposit to start. Rush delivery is +25%, quoted first. Delivery is quoted with the brief. <a href="#contact">Book a 15 minute call to start</a>.</p>
+  <p class="gbody">Prices in USD. 50% deposit to start. Rush delivery is +25%, quoted first. Delivery is quoted with the brief. <a href="#contact">Book a 15 minute call to start</a>, or <a href="/tools/ai-video-ad-cost-calculator/">work out your cost with the calculator</a>.</p>
 </div></section>
 
 <section class="sec" id="guides" style="padding-top:0"><div class="wrap">
@@ -891,6 +921,6 @@ deploy: vercel · tests: 10 passing</div></div>
   <div class="list" id="studioList"></div>
 </aside>
 
-<script src="/app.js?v=d8f3ceef"></script>
+<script src="/app.js?v=8cd1aa82"></script>
 
 </html>

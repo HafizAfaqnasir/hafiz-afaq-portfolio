@@ -535,9 +535,39 @@ body.th-open{overflow:hidden}
 }
 
 @media (max-width:520px){.sec{padding-block:clamp(56px,14vw,80px)}.hero h1{font-size:clamp(2.4rem,11.5vw,3.2rem)}}
+/* P10 design pass */
+.skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--paper);color:var(--stage);padding:12px 18px;font-weight:700;text-decoration:none;border-radius:2px}
+.skip:focus{top:12px}
+.nav ul a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .35s var(--ease),color .2s}
+.nav ul a:hover,.nav ul a:focus-visible{background-size:100% 1px}
+.svc-rel a{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.svc-rel a:hover,.svc-rel a:focus-visible{background-size:100% 2px}
+@media (min-width:901px){
+ .hero{padding-block:clamp(24px,3.4vw,52px) clamp(40px,6vw,80px)}
+ .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ .hero h1{font-size:clamp(2.5rem,4.6vw,4.35rem)}
+ .hero .idc{margin-bottom:18px}
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc strong{font-size:1.15rem}
+ .hero .lede{margin-top:18px}
+ .hero .ctas{margin-top:24px}
+ .reel{height:clamp(420px,40vw,560px)}
+}
+@media (max-width:900px){
+ .hero .idc img{width:56px;height:56px;box-shadow:0 0 0 5px rgba(227,20,12,.14)}
+ .hero .idc .slate{letter-spacing:.04em} .hero .reel{order:6;margin-top:28px} .hero{padding-top:18px} .hero .idc{margin-bottom:12px} .hero .lede{margin-top:14px;font-size:1.06rem} .hero .ctas{margin-top:18px}
+}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:.28s var(--ease) both vtOut}
+ ::view-transition-new(root){animation:.42s var(--ease) both vtIn}
+ @keyframes vtOut{to{opacity:0;transform:translateY(-12px)}}
+ @keyframes vtIn{from{opacity:0;transform:translateY(16px)}}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#app">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="me" href="/" data-home><img src="/media/me.jpg" alt="Hafiz Afaq" width="40" height="40"><span class="nm">Hafiz Afaq<span class="tag">AI GUY</span></span></a>
@@ -578,6 +608,8 @@ body.th-open{overflow:hidden}
   <div class="svcs"><a href="/services/ai-ugc-ads/"><span class="slate">AI UGC video ads</span><b>AI UGC ads</b><small>AI UGC ads for TikTok, Reels and Meta: selfie testimonials, founder interviews and family-reaction ads, one consistent face, your real product. No shipping.</small><i aria-hidden="true">→</i></a><a href="/services/ai-video-ads/"><span class="slate">AI video ad production</span><b>AI video ads &amp; brand films</b><small>AI video ad production for brands in the US, UK and worldwide: character story ads, product films and B2B brand films. Single ads from $1,200.</small><i aria-hidden="true">→</i></a><a href="/services/ai-brand-films/"><span class="slate">AI brand films</span><b>AI brand films</b><small>AI brand films for B2B brands: a 56-second film for a Karachi digital-signage company and a 3-minute story ad, cast, lit and edited like a real shoot.</small><i aria-hidden="true">→</i></a><a href="/services/ai-educational-videos/"><span class="slate">AI educational videos</span><b>AI kids &amp; educational videos</b><small>AI lesson videos and kids rhymes for learning brands: locked characters, correct letters and numbers, original songs and an enrollment call.</small><i aria-hidden="true">→</i></a><a href="/services/ai-vfx-post-production/"><span class="slate">AI VFX and finishing</span><b>AI VFX &amp; post-production</b><small>AI and Python VFX for brand footage: background replacement, product fixes on real UGC, seamless website hero loops and finishing, all without a reshoot.</small><i aria-hidden="true">→</i></a><a href="/services/character-lock/"><span class="slate">Character Lock</span><b>Character Lock</b><small>Character Lock keeps one face, outfit and turnaround the same in every shot, with locked locations and light — the method behind ULTRA’s 3-minute story ad.</small><i aria-hidden="true">→</i></a><a href="/services/same-day-ai-video-ad/"><span class="slate">Same-day AI video ads</span><b>Same-day AI video ads</b><small>Same-day AI video ads for brands in the US, UK and worldwide: one person from brief to final file, with no crew to book and no shoot to schedule.</small><i aria-hidden="true">→</i></a><a href="/services/ai-video-ads-ecommerce/"><span class="slate">AI video ads for ecommerce</span><b>AI video ads for ecommerce brands</b><small>AI video ads for ecommerce and Shopify brands: PDP loops, product films, UGC-style testimonials and hook variants built from your real product photos.</small><i aria-hidden="true">→</i></a></div>
   <div class="sec-head" style="margin-top:clamp(34px,5vw,60px)"><h2>Free tools</h2><p>Free downloads from the work above — no email needed.</p></div>
   <div class="svcs"><a href="/services/character-lock-kit/"><span class="slate">Free download · Character Lock</span><b>Character Lock Kit — free download</b><small>The free Character Lock Kit: the character sheet template, the prompt-lock checklist and the ULTRA worked example. Download the PDF — no email needed.</small><i aria-hidden="true">→</i></a></div>
+  <div class="sec-head" style="margin-top:clamp(34px,5vw,60px)"><h2>By industry, and what it costs</h2><p>Industry pages built on real case studies, a cost calculator and an honest comparison with AI UGC tools.</p></div>
+  <div class="svcs"><a href="/tools/ai-video-ad-cost-calculator/"><span class="slate">Tool</span><b>AI video ad cost calculator</b><small>Work out what your AI video ads will cost: single ads from $1,200, a three-ad pack at $2,950 or monthly creative at $4,800 for 8 ads.</small><i aria-hidden="true">→</i></a><a href="/compare/ai-ugc-tools-vs-done-for-you/"><span class="slate">Compare</span><b>AI UGC tools vs a done-for-you AI ad</b><small>Arcads, Creatify, Runway or a directed AI ad: published tool prices dated 13 Nov 2026, the retake maths, and when each one is the right buy.</small><i aria-hidden="true">→</i></a><a href="/industries/fashion-apparel/"><span class="slate">Industry</span><b>AI video ads for fashion &amp; apparel brands</b><small>A real garment from your store, one model who never changes, and a logo that stays readable in every cut.</small><i aria-hidden="true">→</i></a><a href="/industries/home-appliances-gadgets/"><span class="slate">Industry</span><b>AI video ads for home appliance &amp; gadget brands</b><small>Product films and UGC ads built from the real machine, its real buttons and quirks, with proof in the first frame.</small><i aria-hidden="true">→</i></a><a href="/industries/professional-services/"><span class="slate">Industry</span><b>AI video ads for law firms, clinics &amp; B2B services</b><small>Honest claims, no faked faces, and one consistent presenter across every clip.</small><i aria-hidden="true">→</i></a></div>
   <div class="sec-head" style="margin-top:clamp(34px,5vw,60px)"><h2>Guides</h2><p>How to choose, and what it costs.</p></div>
   <div class="svcs"><a href="/guides/ai-video-ad-vs-ai-ugc/"><span class="slate">Guide · AI video ads</span><b>AI video ad vs AI UGC: which one should you buy?</b><small>AI video ad vs AI UGC: what each one is, which parts AI handles, what the platforms require, and which one fits your brand.</small><i aria-hidden="true">→</i></a><a href="/guides/what-an-ai-video-ad-costs/"><span class="slate">Guide · AI video ads</span><b>What an AI video ad really costs</b><small>Tool clips cost $0.12 to $11, but a finished AI video ad costs more. The retake maths, the done-for-you bands, and what a quote should include.</small><i aria-hidden="true">→</i></a><a href="/guides/do-ai-video-ads-hurt-your-brand/"><span class="slate">Guide · AI video ads</span><b>Do AI video ads hurt your brand?</b><small>The honest answer: no, not if the ad is disclosed and directed. The three rules on every client film, and when only a real person will do.</small><i aria-hidden="true">→</i></a><a href="/guides/keep-same-character-identical-ai-video/"><span class="slate">Guide · AI video ads</span><b>How to keep the same character identical in every shot</b><small>The fix is not a better prompt. It is a system: the same words and the same reference image as the first frame, on every clip. The method behind ULTRA, one bear dad across more than 25 clips.</small><i aria-hidden="true">→</i></a><a href="/guides/how-long-does-an-ai-video-ad-take/"><span class="slate">Guide · AI video ads</span><b>How long does an AI video ad take?</b><small>Most standard short ads take 1 to 3 days from an approved brief. The four stages, what you approve at each one, and what to send first.</small><i aria-hidden="true">→</i></a></div>
   <p class="gbody" style="margin-top:14px"><a href="/guides/">Browse all guides →</a></p>
