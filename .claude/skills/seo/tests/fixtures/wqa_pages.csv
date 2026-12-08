@@ -1,0 +1,12 @@
+url,status,indexable,canonical,page_type,clicks,impressions,position,referring_domains,conversions,word_count,duplicate_of
+https://ex.com/,200,true,https://ex.com/,home,5000,90000,1.5,120,300,800,
+https://ex.com/services/solar-installation,200,true,,landing,40,6000,11.2,0,12,900,
+https://ex.com/services/net-metering,200,true,,landing,15,3000,8.4,3,2,180,
+https://ex.com/blog/old-news-2019,200,true,,blog,0,0,,0,0,300,
+https://ex.com/tag/solar,200,true,,tag,0,40,45,0,0,50,
+https://ex.com/old-page,404,true,,landing,0,0,,4,0,,
+https://ex.com/solar-price,200,true,,blog,10,20000,4.0,2,0,1500,
+https://ex.com/solar-price-2,200,true,,blog,0,300,30,0,0,700,https://ex.com/solar-price
+https://ex.com/thin,200,true,,landing,0,0,,0,0,90,
+https://ex.com/redirected,301,true,,landing,0,0,,0,0,,
+https://ex.com/thankyou,200,false,,landing,0,0,,0,30,100,

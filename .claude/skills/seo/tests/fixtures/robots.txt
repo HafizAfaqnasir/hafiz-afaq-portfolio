@@ -1,0 +1,17 @@
+# test robots
+User-agent: *
+Disallow: /search
+Disallow: /*?sort=
+Allow: /search/help$
+Disallow: /cart/
+
+User-agent: Googlebot
+User-agent: Bingbot
+Disallow: /private/
+Allow: /private/public-page
+Disallow: /*.pdf$
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml

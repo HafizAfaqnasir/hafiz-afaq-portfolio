@@ -1,0 +1,6 @@
+id,title,category,severity,impact,confidence,effort,risk,owner
+T1,Product templates noindexed after release,Technical,critical,5,5,1,1,Dev
+T2,Facet URLs crawlable (2.1M URLs),Technical,high,4,4,3,3,Dev
+C1,Thin location pages (40 near-duplicates),Content,high,4,3,3,2,Content
+O1,Missing meta descriptions,On-page,low,1,4,2,1,SEO
+P1,Hero image lazy-loaded (LCP 4.2s p75),Performance,medium,3,4,1,1,Dev
