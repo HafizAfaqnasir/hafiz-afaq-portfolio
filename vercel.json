@@ -45,6 +45,16 @@
       "source": "/industries/:slug/index.html",
       "destination": "/industries/:slug/",
       "statusCode": 301
+    },
+    {
+      "source": "/privacy/index.html",
+      "destination": "/privacy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms/index.html",
+      "destination": "/terms/",
+      "statusCode": 301
     }
   ],
   "headers": [
